@@ -10,7 +10,8 @@ copyright = "Copyright 2025, lazy-fortran"
 auto-tests = true
 [dependencies]
 fortgen = { git = "https://github.com/lazy-fortran/fortgen.git", rev = "c0df14adc48a320fbb72deed90389021bd89db54" }
-openmp = "*"
+# CriticalSoilModels fork: upstream has `openmp = "*"` here. With OpenMP on, LFortran stops at `!$omp declare target`
+# (https://github.com/lfortran/lfortran/issues/18847). Without it the !$omp lines are comments and the code is serial.
 
 [dev-dependencies]
 test-drive = { git = "https://github.com/fortran-lang/test-drive.git", rev = "791484a79a24cbc00be6f74e53c6e030cb75efe2" }
