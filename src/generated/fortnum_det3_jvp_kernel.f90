@@ -25,7 +25,6 @@ contains
         implicit none
         real(dp), intent(in) :: a, b, c, d, f, g, h, j, k, ta, tb, tc, td, tf, tg, th, tj, tk
         real(dp), intent(out) :: jvp
-        !$omp declare target
         !$acc routine seq
 
         jvp = ta*(f*k - g*j) + tb*(-d*k + g*h) + tc*(d*j - f*h) - td*(b*k - c*j) + tf*(a*k - c*h) + tg* &

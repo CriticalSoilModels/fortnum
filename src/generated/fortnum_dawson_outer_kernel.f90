@@ -25,7 +25,6 @@ contains
         implicit none
         real(dp), intent(in) :: x, f, v
         real(dp), intent(out) :: value, jvp
-        !$omp declare target
         !$acc routine seq
 
         value = sin(f) + f**2

@@ -36,7 +36,6 @@ contains
         implicit none
         real(dp), intent(in) :: x
         real(dp), intent(out) :: value
-        !$omp declare target
         !$acc routine seq
 
         value = x/(sqrt(x + 1) + 1)

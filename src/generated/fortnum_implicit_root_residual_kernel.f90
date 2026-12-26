@@ -26,7 +26,6 @@ contains
         implicit none
         real(dp), intent(in) :: x, p, tp
         real(dp), intent(out) :: residual, f_x, f_p_tp
-        !$omp declare target
         !$acc routine seq
 
         residual = x**2 - p

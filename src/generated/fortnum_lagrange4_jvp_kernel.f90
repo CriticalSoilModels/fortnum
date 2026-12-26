@@ -26,7 +26,6 @@ contains
         real(dp), intent(in) :: x, y1, y2, y3, y4, tx, ty1, ty2, ty3, ty4
         real(dp), intent(out) :: value, jvp
         real(dp) :: tx_m_two, tx_m_one, tx_p_one, tx_sq, tx_cube
-        !$omp declare target
         !$acc routine seq
 
         tx_m_two = x - 2

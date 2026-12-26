@@ -27,7 +27,6 @@ contains
         real(dp), intent(in) :: x1, x2, x3, x4, x5, x6, x7, x8, v1, v2, v3, v4, v5, v6, v7, v8
         real(dp), intent(out) :: value, jvp
         real(dp) :: ttotal
-        !$omp declare target
         !$acc routine seq
 
         ttotal = x1 + x2 + x3 + x4 + x5 + x6 + x7 + x8

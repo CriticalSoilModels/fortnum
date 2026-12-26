@@ -21,7 +21,6 @@ pure subroutine fortnum_lagrange4_jvp_kernel_openmp_target(x, y1, y2, y3, y4, tx
     real(real64), intent(out) :: value, jvp
     real(real64) :: tx_m_two, tx_m_one, tx_p_one, tvalue_total, tx_sq, tx_cube, &
         tjvp_total
-    !$omp declare target
 
     tx_m_two = x + (-2.0_real64)
     tx_m_one = x + (-1.0_real64)

@@ -33,7 +33,6 @@ contains
         implicit none
         real(dp), intent(in) :: a, b, c, d, f, g, h, j, k, u
         real(dp), intent(out) :: ba, bb, bc, bd, bf, bg, bh, bj, bk
-        !$omp declare target
         !$acc routine seq
 
         ba = u*(f*k - g*j)

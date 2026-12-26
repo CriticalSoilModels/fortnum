@@ -25,7 +25,6 @@ contains
         real(dp), intent(in) :: x, u
         real(dp), intent(out) :: vjp
         real(dp) :: texp_two_x, tx_pow_one
-        !$omp declare target
         !$acc routine seq
 
         texp_two_x = exp(x*2)

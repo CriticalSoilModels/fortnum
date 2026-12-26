@@ -27,7 +27,6 @@ contains
         implicit none
         real(dp), intent(in) :: r1, r2, r3, r4, v1, v2, v3, v4
         real(dp), intent(out) :: w1, w2, w3, w4
-        !$omp declare target
         !$acc routine seq
 
         w1 = -(r1*r2*v2 + r1*r3*v3 + r2*r3*v4 + v1*r1**2)

@@ -25,7 +25,6 @@ contains
         implicit none
         real(dp), intent(in) :: y, h, k1, k2
         real(dp), intent(out) :: ystage
-        !$omp declare target
         !$acc routine seq
 
         ystage = y + h*(k1*0.075_dp + k2*0.225_dp)

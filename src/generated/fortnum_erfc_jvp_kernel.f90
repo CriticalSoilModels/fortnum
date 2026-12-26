@@ -24,7 +24,6 @@ contains
         implicit none
         real(dp), intent(in) :: x(:), v(:)
         real(dp), intent(out) :: jvp(:)
-        !$omp declare target
         !$acc routine seq
 
         jvp(1) = -exp(-x(1)**2)*v(1)*1.12837916709551_dp

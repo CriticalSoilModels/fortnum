@@ -27,7 +27,6 @@ contains
         implicit none
         real(dp), intent(in) :: a, b, c, d, u
         real(dp), intent(out) :: ba, bb, bc, bd
-        !$omp declare target
         !$acc routine seq
 
         ba = d*u

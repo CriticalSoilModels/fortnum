@@ -27,7 +27,6 @@ contains
         implicit none
         real(dp), intent(in) :: x(2)
         real(dp), intent(out) :: jac_x(2,2)
-        !$omp declare target
         !$acc routine seq
 
         jac_x(1,1) = x(1)*2

@@ -25,7 +25,6 @@ contains
         implicit none
         real(dp), intent(in) :: u(2)
         real(dp), intent(out) :: f_p_t_u(2)
-        !$omp declare target
         !$acc routine seq
 
         f_p_t_u(1) = -u(1)

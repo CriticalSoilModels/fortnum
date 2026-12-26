@@ -24,7 +24,6 @@ contains
         implicit none
         real(dp), intent(in) :: a, b, c, d, va, vb, vc, vd
         real(dp), intent(out) :: jvp
-        !$omp declare target
         !$acc routine seq
 
         jvp = a*vd + d*va - (b*vc + c*vb)

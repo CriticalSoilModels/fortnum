@@ -26,7 +26,6 @@ contains
         real(dp), intent(in) :: x1, x2, v1, v2
         real(dp), intent(out) :: value, jvp
         real(dp) :: tx1_p_x2
-        !$omp declare target
         !$acc routine seq
 
         tx1_p_x2 = x1 + x2

@@ -25,7 +25,6 @@ contains
         implicit none
         real(dp), intent(in) :: x, p1, tp1, tp2
         real(dp), intent(out) :: f_x, f_p_tp
-        !$omp declare target
         !$acc routine seq
 
         f_x = p1 + x**2*3

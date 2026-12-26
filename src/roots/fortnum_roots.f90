@@ -586,7 +586,6 @@ contains
 
     pure subroutine root_scalar_implicit_jvp_core( &
             f_x, f_p_tp, deriv_floor, dx, reliable)
-        !$omp declare target
         !$acc routine seq
         real(dp), intent(in) :: f_x, f_p_tp, deriv_floor
         real(dp), intent(out) :: dx

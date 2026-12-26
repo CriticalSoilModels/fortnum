@@ -26,7 +26,6 @@ contains
         real(dp), intent(in) :: degree, alpha, beta, x, scale, previous, current
         real(dp), intent(out) :: next
         real(dp) :: ttwo_degree, tnext_total, tnext_total_2
-        !$omp declare target
         !$acc routine seq
 
         ttwo_degree = degree*2

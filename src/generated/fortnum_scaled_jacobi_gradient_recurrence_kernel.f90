@@ -30,7 +30,6 @@ contains
         real(dp), intent(out) :: next, next_x, next_scale
         real(dp) :: ttwo_degree, ttotal, tinv_prod, ttotal_2, talpha_sq_m_beta_sq, ttotal_3, ttotal_4, &
             tscale_sq, talpha_p_degree_m_one, tbeta_p_degree_m_one
-        !$omp declare target
         !$acc routine seq
 
         ttwo_degree = degree*2

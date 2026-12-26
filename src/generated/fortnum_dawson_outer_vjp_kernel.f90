@@ -24,7 +24,6 @@ contains
         implicit none
         real(dp), intent(in) :: x, f, u
         real(dp), intent(out) :: vjp
-        !$omp declare target
         !$acc routine seq
 
         vjp = u*(cos(f) + f*2)*(-f*x*2 + 1)

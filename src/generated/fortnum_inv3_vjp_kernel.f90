@@ -33,7 +33,6 @@ contains
         implicit none
         real(dp), intent(in) :: r1, r2, r3, r4, r5, r6, r7, r8, r9, v1, v2, v3, v4, v5, v6, v7, v8, v9
         real(dp), intent(out) :: w1, w2, w3, w4, w5, w6, w7, w8, w9
-        !$omp declare target
         !$acc routine seq
 
         w1 = -(r1*r2*v2 + r1*r3*v3 + r1*r4*v4 + r1*r7*v7 + r2*r4*v5 + r2*r7*v8 + r3*r4*v6 + r3*r7*v9 + &

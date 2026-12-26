@@ -45,7 +45,6 @@ contains
         real(dp), intent(out) :: value, adjoint1, adjoint2, adjoint3, adjoint4, adjoint5, adjoint6, &
             adjoint7, adjoint8, adjoint9, adjoint10, adjoint11, adjoint12, adjoint13, adjoint14, adjoint15, &
             adjoint16
-        !$omp declare target
         !$acc routine seq
 
         value = sin(x1) + sin(x10) + sin(x11) + sin(x12) + sin(x13) + sin(x14) + sin(x15) + sin(x16) + &
